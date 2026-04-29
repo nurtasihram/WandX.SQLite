@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WandX.SQLite.vcxproj" Id="48cd45d6-3df6-462a-b190-b295085f7a84" />
+</Solution>
